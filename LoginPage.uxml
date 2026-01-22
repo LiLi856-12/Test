@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <!-- page -->
+    <ui:VisualElement name="page" style="position: relative; width: 1624px; height: 750px; overflow: hidden; flex-direction: column;">
+        <!-- box_1 -->
+        <ui:VisualElement name="box_1" style="height: 750px; background-image: url('https://lanhu-oss-proxy.lanhuapp.com/c7886a46844f8d9429541a431b4103f7'); -unity-background-scale-mode: stretch-to-fill; width: 1624px; flex-direction: column;">
+            <!-- block_1 -->
+            <ui:VisualElement name="block_1" style="width: 1624px; height: 750px; background-image: url('https://lanhu-oss-proxy.lanhuapp.com/31b3bf930b35d13eab5cdbc8f00f27e2'); -unity-background-scale-mode: stretch-to-fill; flex-direction: column;">
+                <!-- image-text_2 -->
+                <ui:VisualElement name="image-text_2" style="width: 803px; height: 538px; margin-top: 42px; margin-left: 393px; flex-direction: column; justify-content: space-between;">
+                    <!-- group_1 -->
+                    <ui:VisualElement name="group_1" style="position: relative; width: 803px; height: 493px; background-image: url('https://lanhu-oss-proxy.lanhuapp.com/3fff379c42cab8230fba6c9d6d2efcfd'); -unity-background-scale-mode: stretch-to-fill; flex-direction: column;">
+                        <!-- group_5 -->
+                        <ui:VisualElement name="group_5" style="width: 518px; height: 91px; margin-top: 51px; margin-left: 285px; flex-direction: row; justify-content: space-between;">
+                            <ui:Label name="text_1" text="login" style="width: 263px; height: 87px; color: rgba(253, 175, 44, 1); font-size: 99px; -unity-font-style: normal; -unity-text-align: middle-left; white-space: nowrap;" />
+                            <ui:VisualElement name="image_1" style="width: 78px; height: 78px; margin-top: 13px; background-image: url('https://lanhu-oss-proxy.lanhuapp.com/8b74d021c13e5d8a5126ec8d220a8638'); -unity-background-scale-mode: stretch-to-fill;" />
+                        </ui:VisualElement>
+                        <!-- group_6 -->
+                        <ui:VisualElement name="group_6" style="width: 530px; height: 56px; margin-top: 262px; margin-bottom: 33px; margin-left: 130px; flex-direction: row; justify-content: space-between;">
+                            <!-- section_3 (CONFIRM button) -->
+                            <ui:VisualElement name="section_3" style="height: 56px; background-image: url('https://lanhu-oss-proxy.lanhuapp.com/6bc33823d3fafe1e62037a5a638fca9c'); -unity-background-scale-mode: stretch-to-fill; width: 211px; flex-direction: column;">
+                                <ui:VisualElement name="section_4" style="height: 48px; background-image: url('https://lanhu-oss-proxy.lanhuapp.com/3b3052bdeaa6b210f948d5a99efec21e'); -unity-background-scale-mode: stretch-to-fill; width: 196px; margin-top: 7px; margin-left: 10px; flex-direction: column;">
+                                    <ui:VisualElement name="block_2" style="height: 40px; background-image: url('https://lanhu-dds-backend.oss-cn-beijing.aliyuncs.com/merge_image/imgs/135c132a46764b95ba7141188112d81c_mergeImage.png'); -unity-background-scale-mode: stretch-to-fill; width: 193px; margin-top: 5px; margin-left: -1px; flex-direction: column;">
+                                        <ui:VisualElement name="box_2" style="height: 40px; width: 193px; flex-direction: column;">
+                                            <ui:VisualElement name="text-wrapper_3" style="height: 40px; width: 193px; flex-direction: column;">
+                                                <ui:Label name="text_7" text="CONFIRM" style="width: 122px; height: 16px; color: rgba(0, 0, 0, 1); font-size: 22px; -unity-font-style: normal; -unity-text-align: middle-left; white-space: nowrap; margin-top: 12px; margin-left: 35px;" />
+                                            </ui:VisualElement>
+                                        </ui:VisualElement>
+                                    </ui:VisualElement>
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                            <!-- section_5 (LOGIN AS GUEST button) -->
+                            <ui:VisualElement name="section_5" style="height: 56px; background-image: url('https://lanhu-oss-proxy.lanhuapp.com/54964537ef40e47bc5234bab516d8010'); -unity-background-scale-mode: stretch-to-fill; width: 211px; flex-direction: column;">
+                                <ui:VisualElement name="group_3" style="height: 48px; background-image: url('https://lanhu-oss-proxy.lanhuapp.com/e4814cd853f32d37d5d7e1cf667ddea3'); -unity-background-scale-mode: stretch-to-fill; width: 196px; margin-top: 7px; margin-left: 10px; flex-direction: column;">
+                                    <ui:VisualElement name="box_3" style="height: 40px; background-image: url('https://lanhu-dds-backend.oss-cn-beijing.aliyuncs.com/merge_image/imgs/e009364355b34a8ca5df48c5f0bb5521_mergeImage.png'); -unity-background-scale-mode: stretch-to-fill; width: 193px; margin-top: 5px; margin-left: -1px; flex-direction: column;">
+                                        <ui:VisualElement name="block_3" style="height: 40px; width: 193px; flex-direction: column;">
+                                            <ui:VisualElement name="text-wrapper_4" style="height: 40px; width: 193px; flex-direction: column;">
+                                                <ui:Label name="text_8" text="LOGIN AS GUEST" style="width: 158px; height: 16px; color: rgba(0, 0, 0, 1); font-size: 22px; -unity-font-style: normal; -unity-text-align: middle-left; white-space: nowrap; margin-top: 12px; margin-left: 19px;" />
+                                            </ui:VisualElement>
+                                        </ui:VisualElement>
+                                    </ui:VisualElement>
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <!-- block_6 (Form area) -->
+                        <ui:VisualElement name="block_6" style="height: 285px; background-image: url('https://lanhu-oss-proxy.lanhuapp.com/3a12b460d0c3ceea0dffe8637dfd24cb'); -unity-background-scale-mode: stretch-to-fill; width: 657px; position: absolute; left: 79px; top: 165px; flex-direction: column;">
+                            <ui:VisualElement name="section_2" style="height: 264px; background-image: url('https://lanhu-oss-proxy.lanhuapp.com/69f7e109f2f2f2876dabf32014d34f22'); -unity-background-scale-mode: stretch-to-fill; margin-top: 21px; width: 657px; flex-direction: column;">
+                                <!-- ACCOUNT row -->
+                                <ui:VisualElement name="text-wrapper_8" style="width: 533px; height: 23px; margin-top: 51px; margin-left: 32px; flex-direction: row; justify-content: space-between;">
+                                    <ui:Label name="text_2" text="ACCOUNT" style="width: 144px; height: 19px; color: rgba(255, 255, 255, 1); font-size: 29px; -unity-font-style: normal; -unity-text-align: middle-center; white-space: nowrap;" />
+                                    <ui:Label name="text_4" text="Enter your email address" style="width: 318px; height: 20px; color: rgba(110, 47, 206, 1); font-size: 22px; -unity-font-style: normal; -unity-text-align: middle-center; white-space: nowrap; margin-top: 3px;" />
+                                </ui:VisualElement>
+                                <!-- password row -->
+                                <ui:VisualElement name="text-wrapper_9" style="width: 505px; height: 21px; margin-top: 58px; margin-left: 32px; flex-direction: row; justify-content: space-between;">
+                                    <ui:Label name="text_3" text="password" style="width: 170px; height: 19px; color: rgba(255, 255, 255, 1); font-size: 29px; -unity-font-style: normal; -unity-text-align: middle-center; white-space: nowrap;" />
+                                    <ui:Label name="text_5" text="Enter your password" style="width: 262px; height: 20px; color: rgba(110, 47, 206, 1); font-size: 22px; -unity-font-style: normal; -unity-text-align: middle-center; white-space: nowrap; margin-top: 1px;" />
+                                </ui:VisualElement>
+                                <!-- REGISTRATIONS row -->
+                                <ui:VisualElement name="text-wrapper_10" style="width: 202px; height: 16px; margin-top: 40px; margin-bottom: 55px; margin-left: 385px; flex-direction: row;">
+                                    <ui:Label name="text_6" text="REGISTRATIONS" style="width: 202px; height: 16px; color: rgba(70, 2, 135, 1); font-size: 22px; -unity-font-style: normal; -unity-text-align: middle-center; white-space: nowrap;" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <!-- block_8 (Age confirmation) -->
+                    <ui:VisualElement name="block_8" style="width: 725px; height: 28px; margin-top: 17px; margin-left: 74px; flex-direction: row; justify-content: flex-end;">
+                        <ui:VisualElement name="image-wrapper_1" style="width: 36px; height: 32px; border-width: 2px; border-color: rgba(255, 255, 255, 1); margin-top: -2px; margin-left: -2px; flex-direction: column;" />
+                        <ui:Label name="text_9" text="I am at least 19 years old (I am over 19 years old)" style="width: 669px; height: 23px; color: rgba(255, 255, 255, 1); font-size: 27px; -unity-font-style: bold; -unity-text-align: middle-left; white-space: nowrap; margin-top: 3px; margin-left: 22px;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <!-- section_6 (Terms and conditions) -->
+                <ui:VisualElement name="section_6" style="width: 505px; height: 29px; margin-top: 12px; margin-bottom: 129px; margin-left: 467px; flex-direction: row;">
+                    <ui:VisualElement name="label_1" style="width: 33px; height: 29px; background-image: url('https://lanhu-oss-proxy.lanhuapp.com/49b44d3e980130905db10d6da8ba528e'); -unity-background-scale-mode: stretch-to-fill;" />
+                    <ui:Label name="text_10" text="I accept the" style="width: 161px; height: 21px; color: rgba(255, 255, 255, 1); font-size: 27px; -unity-font-style: bold; -unity-text-align: middle-left; white-space: nowrap; margin-top: 4px; margin-left: 23px;" />
+                    <ui:Label name="text_11" text="terms and conditions" style="width: 276px; height: 17px; color: rgba(247, 201, 83, 1); font-size: 27px; -unity-font-style: bold; -unity-text-align: middle-left; white-space: nowrap; margin-top: 4px; margin-left: 12px;" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
